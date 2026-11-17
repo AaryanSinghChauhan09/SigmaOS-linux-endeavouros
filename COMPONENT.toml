@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-linux-endeavouros"
-description = "EndeavourOS terminal-centric Arch integration"
+description = "SigmaOS component SigmaOS-linux-endeavouros"
 version = "0.1.0"
 tier = 3
 
