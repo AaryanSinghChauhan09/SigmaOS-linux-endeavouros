@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-endeavouros-maintenance
-description: Maintain SigmaOS-linux-endeavouros (system): SigmaOS component SigmaOS-linux-endeavouros
+description: "Maintain SigmaOS-linux-endeavouros (system): SigmaOS component SigmaOS-linux-endeavouros"
 ---
 
 # SigmaOS-linux-endeavouros Maintenance & Parity Skill
