@@ -1,6 +1,6 @@
 # SigmaOS-linux-endeavouros
 
-SigmaOS component SigmaOS-linux-endeavouros
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
