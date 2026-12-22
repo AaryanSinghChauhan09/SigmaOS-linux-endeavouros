@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component SigmaOS-linux-endeavouros
+- **Description:** Linux distribution persona for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-linux-endeavouros` · Version `0.1.0` · Kind `messaging` · Category `Messaging`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
